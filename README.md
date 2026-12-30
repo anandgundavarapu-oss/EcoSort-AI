@@ -1,36 +1,54 @@
-
 # ♻️ EcoSort AI
-## AI-Based Recycling & Waste Management
+### AI-Based Recycling & Waste Management System
 
-### 1. Project Overview
+**Smart waste classification. Better recycling decisions. A cleaner future.**
 
-EcoSort AI is an artificial intelligence-based waste classification and recycling recommendation system.
+EcoSort AI is an AI-powered waste classification and recycling recommendation system that uses deep learning to identify waste materials from uploaded images and provide appropriate recycling and disposal guidance.
 
-The application uses a deep learning model based on MobileNetV2 to identify different types of waste from uploaded images. It provides classification results, confidence scores and appropriate recycling or disposal recommendations.
+Built using **MobileNetV2, TensorFlow/Keras and Streamlit**, EcoSort AI combines image classification, recycling recommendations and waste analytics in one application.
 
-The system also includes a dashboard to visualize waste classification statistics and maintain classification history during an application session.
+---
 
-### 2. Project Objectives
+## 🚀 Key Features
 
-- Automate waste classification using artificial intelligence.
-- Identify different waste categories from images.
-- Provide recycling and disposal recommendations.
-- Encourage proper waste segregation.
-- Visualize waste classification statistics.
-- Support environmentally responsible waste management.
+- **AI Waste Classification:** Automatically identifies waste from uploaded images.
+- **Six Waste Categories:** Cardboard, Glass, Metal, Paper, Plastic and Trash.
+- **Confidence Scores:** Displays the model's prediction confidence.
+- **Recycling Recommendations:** Provides disposal instructions and recycling guidance.
+- **Analytics Dashboard:** Visualizes classification statistics and category distribution.
+- **Classification History:** Displays previously classified items during the active application session.
 
-### 3. Waste Categories
+## 🗂️ Supported Waste Categories
 
-The system identifies six categories:
+| Category | Description |
+|---|---|
+| Cardboard | Cardboard boxes and packaging |
+| Glass | Glass bottles and containers |
+| Metal | Metal cans and objects |
+| Paper | Paper products and sheets |
+| Plastic | Plastic bottles and packaging |
+| Trash | General non-recyclable waste |
 
-1. Cardboard
-2. Glass
-3. Metal
-4. Paper
-5. Plastic
-6. Trash
+## 🧠 AI Model Architecture
 
-### 4. Technology Stack
+EcoSort AI uses **MobileNetV2 Transfer Learning**.
+
+- Pretrained ImageNet weights.
+- Custom classification layers.
+- Input image dimensions: 224 × 224 pixels.
+- Output: Six-class Softmax classification.
+
+### System Workflow
+
+1. User uploads a waste image.
+2. Image preprocessing prepares the input.
+3. MobileNetV2 extracts image features.
+4. The classification layer predicts the waste category.
+5. The application displays the result and confidence score.
+6. The recommendation module provides disposal guidance.
+7. Dashboard statistics are updated.
+
+## 🛠️ Technology Stack
 
 | Component | Technology |
 |---|---|
@@ -42,65 +60,22 @@ The system identifies six categories:
 | Data Analysis | Pandas |
 | Visualization | Plotly, Matplotlib |
 | Model Evaluation | Scikit-learn |
+| Database | SQLite |
 
-### 5. System Features
+## 📊 Dataset Information
 
-#### AI Waste Classification
-- Upload waste images.
-- Predict the waste category.
-- Display AI confidence scores.
+**Dataset:** Garbage Classification Dataset
 
-#### Recycling Recommendations
-- Identify whether waste is recyclable.
-- Provide disposal instructions.
-- Suggest preparation methods.
-- Display environmental benefits.
+**Source:** [Kaggle – Garbage Classification](https://www.kaggle.com/datasets/asdasdasasdas/garbage-classification)
 
-#### Analytics Dashboard
-- Total classified images.
-- Average prediction confidence.
-- Number of identified categories.
-- Waste category distribution chart.
+- Total images: 2,527
+- Training images: 2,022
+- Validation images: 505
+- Number of categories: 6
 
-#### Classification History
-- Display previously classified items.
-- Show prediction confidence.
-- Record classification timestamps.
+## 📈 Model Evaluation Results
 
-### 6. AI Model Architecture
-
-EcoSort AI uses MobileNetV2 with transfer learning.
-
-The model uses pretrained ImageNet weights as a feature extractor and a custom classification layer to identify six waste categories.
-
-Image input size: 224 × 224 pixels.
-
-Output layer: Softmax classification with six categories.
-
-### 7. Dataset Information
-
-Dataset: Garbage Classification Dataset.
-
-Source:
-https://www.kaggle.com/datasets/asdasdasasdas/garbage-classification
-
-Total images: 2,527.
-
-Dataset categories:
-- Cardboard
-- Glass
-- Metal
-- Paper
-- Plastic
-- Trash
-
-Dataset split:
-- 80% Training
-- 20% Validation
-
-### 8. Model Evaluation
-
-Validation accuracy: 85.54%.
+**Validation Accuracy: 85.54%**
 
 | Category | Precision | Recall | F1-score |
 |---|---:|---:|---:|
@@ -111,107 +86,163 @@ Validation accuracy: 85.54%.
 | Plastic | 0.83 | 0.81 | 0.82 |
 | Trash | 0.73 | 0.65 | 0.69 |
 
-Macro F1-score: 0.83.
+| Metric | Score |
+|---|---:|
+| Macro F1-score | 0.83 |
+| Weighted F1-score | 0.86 |
 
-Weighted F1-score: 0.86.
+**Confusion Matrix**
 
-Evaluation graph:
-results/confusion_matrix.png
+![EcoSort AI Confusion Matrix](results/confusion_matrix.png)
 
-### 9. Project Structure
+## 🏗️ Project Structure
 
+```text
 AI_Recycling_Waste_Management/
-|
-|-- app/
-|   |-- main.py
-|
-|-- models/
-|   |-- train_model.py
-|   |-- evaluate_model.py
-|   |-- waste_classifier.keras
-|
-|-- data/
-|   |-- waste_dataset/
-|
-|-- utils/
-|   |-- classifier.py
-|   |-- preprocessing.py
-|   |-- recommendations.py
-|
-|-- results/
-|   |-- confusion_matrix.png
-|   |-- evaluation_summary.txt
-|
-|-- uploads/
-|-- README.md
-|-- requirements.txt
+│
+├── app/
+│   └── main.py
+│
+├── data/
+│   └── waste_dataset/
+│       ├── cardboard/
+│       ├── glass/
+│       ├── metal/
+│       ├── paper/
+│       ├── plastic/
+│       └── trash/
+│
+├── docs/
+│   ├── product_backlog.md
+│   ├── project_objectives.md
+│   ├── project_validation.md
+│   ├── project_workflow.md
+│   ├── review1_presentation_outline.md
+│   ├── sprint_backlog.md
+│   ├── system_architecture.md
+│   ├── technology_stack.md
+│   ├── test_cases.md
+│   └── user_stories.md
+│
+├── models/
+│   ├── train_model.py
+│   ├── evaluate_model.py
+│   └── waste_classifier.keras
+│
+├── results/
+│   ├── confusion_matrix.png
+│   └── evaluation_summary.txt
+│
+├── utils/
+│   ├── classifier.py
+│   ├── database.py
+│   ├── preprocessing.py
+│   └── recommendations.py
+│
+├── requirements.txt
+└── README.md
+```
 
-### 10. Installation and Execution
+## 💻 Installation and Execution
 
-Step 1: Clone or download the project.
+### 1. Clone the Repository
 
-Step 2: Create a virtual environment.
+```bash
+git clone https://github.com/anandgundavarapu-oss/EcoSort-AI.git
+cd EcoSort-AI
+```
 
+### 2. Create a Virtual Environment
+
+```bash
 python3 -m venv venv
+```
 
-Step 3: Activate the environment.
+### 3. Activate the Environment
 
-macOS / Linux:
+**macOS / Linux**
 
+```bash
 source venv/bin/activate
+```
 
-Windows:
+**Windows**
 
+```bash
 venv\Scripts\activate
+```
 
-Step 4: Install dependencies.
+### 4. Install Dependencies
 
+```bash
 pip install -r requirements.txt
+```
 
-Step 5: Run the application.
+### 5. Run the Application
 
+```bash
 streamlit run app/main.py
+```
 
-Step 6: Open the local URL displayed in the terminal.
+Open the local URL displayed in your terminal.
 
-### 11. Model Training
+## 🔬 Model Training and Evaluation
 
-To train the model again:
+To train the model:
 
+```bash
 python models/train_model.py
+```
 
-### 12. Model Evaluation
+To evaluate the model:
 
-To evaluate the trained model:
-
+```bash
 python models/evaluate_model.py
+```
 
-The evaluation script generates a confusion matrix and displays classification metrics.
+The evaluation script generates classification metrics and a confusion matrix.
 
-### 13. Current Limitations
+## ⚠️ Current Limitations
 
 - Classification is limited to six waste categories.
 - Prediction quality depends on image quality and dataset diversity.
-- Plastic recyclability depends on local recycling facilities and plastic type.
-- Classification history is currently maintained within the active application session.
+- Plastic recyclability varies depending on plastic type and local facilities.
+- Classification history is maintained within the active application session.
 - Validation performance may differ from real-world performance.
 
-### 14. Future Enhancements
+## 🔮 Future Enhancements
 
 - Persistent database storage.
 - Real-time camera-based waste detection.
-- More waste categories.
-- Improved model accuracy using larger datasets.
-- Smart waste-bin integration using IoT.
+- Additional waste categories.
+- Improved accuracy using larger and more diverse datasets.
+- IoT-enabled smart waste bins.
 - Location-aware recycling facility recommendations.
 - Mobile application integration.
 
-### 15. Project Status
+## 📌 Project Status
 
-Current Development Stage: Working MVP.
+| Attribute | Status |
+|---|---|
+| Development Stage | Working MVP |
+| Model | Trained |
+| Waste Categories | 6 |
+| Validation Accuracy | 85.54% |
+| Review Target | TRL 2–3 |
 
-Technology Readiness Level: Targeting TRL 2–3 for Internal Review 1, subject to project validation.
+*Technology Readiness Level is a project target for Internal Review 1, subject to project validation.*
 
 ---
 
-**EcoSort AI — Towards Smarter and Sustainable Waste Management.**
+## 👨‍💻 Developer
+
+**ANAND G**
+
+GitHub: [@anandgundavarapu-oss](https://github.com/anandgundavarapu-oss)
+
+**Project Repository:** [EcoSort-AI](https://github.com/anandgundavarapu-oss/EcoSort-AI)
+
+---
+
+### ♻️ EcoSort AI
+**Towards Smarter and Sustainable Waste Management.**

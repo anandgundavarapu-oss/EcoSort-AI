@@ -1,0 +1,57 @@
+========================================
+          ECOSORT AI
+  AI-BASED RECYCLING & WASTE MANAGEMENT
+          MODEL EVALUATION
+========================================
+
+1. MODEL INFORMATION
+
+Model Architecture: MobileNetV2
+Learning Method: Transfer Learning
+Number of Waste Categories: 6
+Dataset Images: 2527
+Validation Images: 505
+
+2. WASTE CATEGORIES
+
+1. Cardboard
+2. Glass
+3. Metal
+4. Paper
+5. Plastic
+6. Trash
+
+3. MODEL PERFORMANCE
+
+Validation Accuracy: 85.54%
+
+4. CLASSIFICATION METRICS
+
+Category    Precision    Recall    F1-Score
+
+Cardboard      0.86       0.93       0.90
+Glass          0.84       0.89       0.87
+Metal          0.78       0.85       0.82
+Paper          0.98       0.88       0.93
+Plastic        0.83       0.81       0.82
+Trash          0.73       0.65       0.69
+
+5. OVERALL METRICS
+
+Macro Average F1-Score: 0.83
+Weighted Average F1-Score: 0.86
+
+6. OBSERVATIONS
+
+- Paper achieved the highest F1-score.
+- Trash was the most challenging category.
+- The model successfully classifies six waste categories.
+- Further training and dataset improvements may improve performance.
+
+7. EVALUATION ARTIFACTS
+
+Confusion Matrix: results/confusion_matrix.png
+
+========================================
+             END OF REPORT
+========================================

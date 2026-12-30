@@ -29,14 +29,28 @@ Built using **MobileNetV2, TensorFlow/Keras and Streamlit**, EcoSort AI combines
 | Plastic | Plastic bottles and packaging |
 | Trash | General non-recyclable waste |
 
-## 🧠 AI Model Architecture
+## 🏗️ System Architecture
 
-EcoSort AI uses **MobileNetV2 Transfer Learning**.
+The following architecture illustrates the complete EcoSort AI workflow, from image upload to waste classification, recycling recommendations and analytics.
 
-- Pretrained ImageNet weights.
-- Custom classification layers.
-- Input image dimensions: 224 × 224 pixels.
-- Output: Six-class Softmax classification.
+```mermaid
+flowchart TD
+    A[User] --> B[Streamlit Web Application]
+    B --> C[Image Upload]
+    C --> D[Image Preprocessing]
+    D --> E[MobileNetV2 AI Model]
+    E --> F[Waste Classification]
+    F --> G[Predicted Category and Confidence]
+
+    G --> H[Recycling Recommendation Engine]
+    G --> I[SQLite Database]
+
+    H --> J[Disposal and Recycling Guidance]
+    I --> K[Classification History]
+    K --> L[Analytics Dashboard]
+    J --> B
+    L --> B
+```
 
 ### System Workflow
 
@@ -46,7 +60,18 @@ EcoSort AI uses **MobileNetV2 Transfer Learning**.
 4. The classification layer predicts the waste category.
 5. The application displays the result and confidence score.
 6. The recommendation module provides disposal guidance.
-7. Dashboard statistics are updated.
+7. Classification statistics are updated.
+
+For detailed architecture documentation, see [System Architecture](docs/system_architecture.md).
+
+## 🧠 AI Model Architecture
+
+EcoSort AI uses **MobileNetV2 Transfer Learning**.
+
+- Pretrained ImageNet weights.
+- Custom classification layers.
+- Input image dimensions: 224 × 224 pixels.
+- Output: Six-class Softmax classification.
 
 ## 🛠️ Technology Stack
 
@@ -91,11 +116,11 @@ EcoSort AI uses **MobileNetV2 Transfer Learning**.
 | Macro F1-score | 0.83 |
 | Weighted F1-score | 0.86 |
 
-**Confusion Matrix**
+### Confusion Matrix
 
 ![EcoSort AI Confusion Matrix](results/confusion_matrix.png)
 
-## 🏗️ Project Structure
+## 📁 Project Structure
 
 ```text
 AI_Recycling_Waste_Management/
@@ -231,8 +256,6 @@ The evaluation script generates classification metrics and a confusion matrix.
 | Review Target | TRL 2–3 |
 
 *Technology Readiness Level is a project target for Internal Review 1, subject to project validation.*
-
----
 
 ## 👨‍💻 Developer
 

@@ -1,13 +1,12 @@
-
 # EcoSort AI — Sprint 1 Backlog
 
 ## 1. Sprint Information
 
-- Project: EcoSort AI
-- Sprint: Sprint 1
-- Sprint Goal: Develop a working AI-based waste classification MVP with recycling recommendations and classification history.
-- Sprint Duration: Initial development sprint
-- Target Review: Major Project Review 1
+- **Project:** EcoSort AI
+- **Sprint:** Sprint 1
+- **Sprint Goal:** Develop a working AI-based waste classification MVP with recycling recommendations, classification history and analytics.
+- **Sprint Duration:** Initial development sprint
+- **Target Review:** Major Project Review 1
 
 ## 2. Sprint Tasks
 
@@ -28,8 +27,8 @@
 | SB13 | Develop analytics dashboard | High | Completed |
 | SB14 | Prepare technical documentation | High | Completed |
 | SB15 | Prepare product backlog | High | Completed |
-| SB16 | Perform final MVP testing | High | In Progress |
-| SB17 | Prepare project demonstration | High | Planned |
+| SB16 | Perform final MVP testing | High | Completed |
+| SB17 | Prepare project demonstration | High | In Progress |
 | SB18 | Prepare Review 1 presentation | High | Planned |
 
 ## 3. Sprint Deliverables
@@ -41,23 +40,46 @@
 5. SQLite-based classification history.
 6. Waste analytics dashboard.
 7. Technical documentation.
-8. Product and sprint backlogs.
+8. Product backlog and sprint backlog.
+9. GitHub repository containing the project source code and documentation.
 
 ## 4. Acceptance Criteria
 
-The Sprint 1 MVP will be considered functionally ready when:
+The Sprint 1 MVP is considered functionally ready when:
 
-- Users can upload supported waste images.
-- The AI model predicts one of the six supported categories.
-- The application displays prediction confidence.
-- Appropriate recycling recommendations are displayed.
-- Classification records are stored in SQLite.
-- Previously stored records remain available after application restart.
-- The analytics dashboard displays stored classification statistics.
+| ID | Acceptance Criterion | Expected Result |
+|---|---|---|
+| AC01 | Upload a supported waste image | Image is accepted by the application |
+| AC02 | Classify uploaded image | One of six waste categories is predicted |
+| AC03 | Display prediction confidence | Confidence percentage is visible |
+| AC04 | Generate recycling recommendation | Relevant guidance is displayed |
+| AC05 | Store classification record | Record is saved in SQLite |
+| AC06 | Retrieve classification history | Previously stored records are displayed |
+| AC07 | Restart application | Existing database records remain available |
+| AC08 | Display analytics | Classification statistics are visible |
 
-## 5. Sprint Outcome
+## 5. Testing Summary
 
-The current implementation provides the core MVP features. Final testing, demonstration preparation and review presentation preparation remain to be completed.
+The following functional tests have been performed:
+
+- Image upload and classification.
+- Testing across all six waste categories.
+- Prediction confidence display.
+- Recycling recommendation generation.
+- SQLite classification record storage.
+- Classification history verification.
+- Database persistence after application restart.
+- Analytics dashboard verification.
+
+## 6. Sprint Outcome
+
+The Sprint 1 implementation has delivered the core EcoSort AI MVP.
+
+The application integrates AI-based waste classification, recycling recommendations, SQLite database management and an analytics dashboard.
+
+The trained model achieved 85.54% validation accuracy on 505 validation images.
+
+The remaining activities are project demonstration preparation, Review 1 presentation preparation and final review readiness checks.
 
 ---
 

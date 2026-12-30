@@ -1,42 +1,52 @@
-
 # EcoSort AI — Project Objectives and Scope
 
-## 1. Problem Statement
+## 1. Introduction
 
-Improper waste segregation is a major environmental challenge. Recyclable and non-recyclable materials are frequently mixed together, making waste collection, sorting and recycling more difficult.
+Waste management is an important environmental challenge. Improper waste segregation can reduce recycling efficiency and increase the amount of waste sent to landfills.
 
-Manual waste classification can also be time-consuming and inconsistent.
+EcoSort AI is an artificial intelligence-based waste classification and recycling recommendation system designed to help users identify waste materials through image recognition and understand appropriate disposal methods.
 
-EcoSort AI aims to address this problem through artificial intelligence-based image classification and recycling guidance.
+## 2. Problem Statement
 
-## 2. Aim
+Recyclable and non-recyclable waste materials are frequently mixed together, making waste collection, sorting and recycling more difficult.
 
-To develop an AI-based waste classification and recycling recommendation system that helps users identify waste materials and understand appropriate disposal methods.
+Traditional manual waste classification can be time-consuming and inconsistent.
 
-## 3. Primary Objectives
+There is a need for an accessible and intelligent system that can identify different waste materials and provide appropriate recycling guidance.
 
-1. Develop an image-based waste classification system.
-2. Identify six waste categories using deep learning.
-3. Display prediction confidence scores.
-4. Provide recycling and disposal recommendations.
-5. Store classification records in a database.
-6. Develop an analytics dashboard.
-7. Promote awareness of proper waste segregation.
+## 3. Aim
 
-## 4. Project Scope
+To develop an AI-based waste classification and recycling recommendation system that identifies waste materials from uploaded images and helps users understand appropriate disposal methods.
 
-### Included in the Current MVP
+## 4. Primary Objectives
 
-- Image upload through a web interface.
-- AI-based waste classification.
-- Six waste categories.
-- Confidence score display.
-- Recycling recommendations.
-- SQLite database storage.
+1. Develop an image-based waste classification system using deep learning.
+2. Identify six waste categories: cardboard, glass, metal, paper, plastic and trash.
+3. Display prediction results with confidence scores.
+4. Provide category-specific recycling and disposal recommendations.
+5. Store classification records using an SQLite database.
+6. Develop an interactive analytics dashboard.
+7. Promote awareness of proper waste segregation and sustainable waste management.
+
+## 5. Project Scope
+
+### 5.1 Included in the Current MVP
+
+The current implementation includes:
+
+- Image upload through a Streamlit web interface.
+- Image preprocessing and format handling.
+- MobileNetV2-based AI waste classification.
+- Six supported waste categories.
+- Prediction confidence display.
+- Recycling and disposal recommendations.
+- SQLite database integration.
 - Classification history.
 - Analytics dashboard.
 
-### Outside the Current MVP
+### 5.2 Outside the Current MVP
+
+The following features are outside the scope of the current implementation:
 
 - Automated physical waste sorting.
 - Robotic waste collection.
@@ -44,30 +54,45 @@ To develop an AI-based waste classification and recycling recommendation system 
 - Real-time municipal waste monitoring.
 - Direct integration with recycling facilities.
 
-These features may be considered for future development.
+These features may be explored during future development.
 
-## 5. Expected Outcomes
+## 6. Expected Outcomes
 
-- A functional web-based waste classification application.
-- AI-based identification of waste materials.
-- Useful recycling and disposal guidance.
-- Permanent storage of classification records.
-- Visual analytics for waste classification.
+The expected outcomes of EcoSort AI are:
 
-## 6. Social and Environmental Benefits
+1. A functional web-based waste classification application.
+2. Automated identification of waste materials using AI.
+3. Recycling and disposal guidance for identified categories.
+4. Persistent storage of classification records.
+5. Visual analytics for understanding waste classification patterns.
+6. An accessible foundation for future intelligent waste management solutions.
 
-- Encourages proper waste segregation.
-- Supports recycling awareness.
-- Helps reduce contamination of recyclable waste.
-- Promotes environmentally responsible disposal practices.
+## 7. Social and Environmental Benefits
 
-## 7. Future Scope
+EcoSort AI aims to contribute to sustainable waste management by:
 
-- Expand the number of waste categories.
-- Improve classification performance.
-- Introduce real-time camera detection.
-- Integrate IoT-based waste monitoring.
-- Explore automated waste sorting systems.
+- Encouraging proper waste segregation.
+- Increasing recycling awareness.
+- Helping reduce contamination of recyclable materials.
+- Promoting environmentally responsible disposal practices.
+- Demonstrating the practical application of artificial intelligence to environmental challenges.
+
+## 8. Future Scope
+
+Future development opportunities include:
+
+1. Expanding the number of supported waste categories.
+2. Improving classification accuracy and model generalization.
+3. Introducing real-time camera-based waste detection.
+4. Integrating IoT-based waste monitoring.
+5. Exploring automated waste sorting systems.
+6. Developing connections with recycling and waste management facilities.
+
+## 9. Conclusion
+
+EcoSort AI demonstrates how artificial intelligence can support waste classification and recycling awareness.
+
+The current MVP establishes a foundation for a more intelligent, accessible and sustainable waste management system.
 
 ---
 

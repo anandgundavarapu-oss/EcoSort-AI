@@ -1,86 +1,167 @@
-
 # EcoSort AI — Technology Stack
 
-## 1. Programming Language
+## 1. Introduction
+
+EcoSort AI uses a combination of artificial intelligence, deep learning, image processing, database management and data visualization technologies to develop an intelligent waste classification and recycling recommendation application.
+
+## 2. Programming Language
 
 **Python 3.11**
 
-Used for application development, image processing, AI model integration and database operations.
+Python is the primary programming language used for:
 
-## 2. Deep Learning Framework
+- Application development.
+- Image preprocessing.
+- AI model integration.
+- Database operations.
+- Data analysis.
+
+## 3. Deep Learning Framework
 
 **TensorFlow and Keras**
 
-Used to develop, train and evaluate the waste classification model.
+TensorFlow and Keras are used to:
 
-## 3. AI Architecture
+- Develop the waste classification model.
+- Implement transfer learning.
+- Train and evaluate the model.
+- Load the trained model for application predictions.
+
+## 4. AI Architecture
 
 **MobileNetV2**
 
-A pretrained convolutional neural network used through transfer learning for image classification.
+MobileNetV2 is a lightweight convolutional neural network used for image classification.
 
-Input image dimensions: 224 × 224 × 3.
+EcoSort AI uses transfer learning with a pretrained MobileNetV2 architecture to identify waste materials.
 
-Output classes: 6.
+**Model Configuration:**
 
-## 4. Web Application Framework
+| Parameter | Value |
+|---|---|
+| Architecture | MobileNetV2 |
+| Input Dimensions | 224 × 224 × 3 |
+| Output Classes | 6 |
+| Learning Approach | Transfer Learning |
+| Framework | TensorFlow / Keras |
+
+**Supported Categories:**
+
+1. Cardboard
+2. Glass
+3. Metal
+4. Paper
+5. Plastic
+6. Trash
+
+## 5. Web Application Framework
 
 **Streamlit**
 
-Used to build the interactive web interface, image upload functionality and analytics dashboard.
+Streamlit is used to develop the interactive web application.
 
-## 5. Image Processing
+Its responsibilities include:
+
+- Providing the user interface.
+- Supporting image uploads.
+- Displaying AI classification results.
+- Showing confidence scores.
+- Presenting recycling recommendations.
+- Displaying analytics and classification history.
+
+## 6. Image Processing
 
 **Pillow and NumPy**
 
-Used to process uploaded images, convert image formats, resize images and prepare numerical input for the model.
+These libraries are used for image processing and numerical operations.
 
-## 6. Data Analysis
+Their responsibilities include:
+
+- Reading uploaded images.
+- Converting images into RGB format.
+- Resizing images to the required dimensions.
+- Converting images into numerical arrays.
+- Preparing image input for the AI model.
+
+## 7. Data Analysis
 
 **Pandas**
 
-Used to organize and analyse waste classification records.
+Pandas is used to organize, process and analyse classification records retrieved from the database.
 
-## 7. Data Visualization
+## 8. Data Visualization
 
 **Plotly and Matplotlib**
 
-Used to visualize classification statistics and generate the model confusion matrix.
+These libraries support graphical representation of project results.
 
-## 8. Model Evaluation
+They are used for:
+
+- Waste category distribution.
+- Classification statistics.
+- Analytics visualizations.
+- Confusion matrix generation.
+
+## 9. Model Evaluation
 
 **Scikit-learn**
 
-Used to calculate:
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion matrix
+Scikit-learn is used to evaluate the classification model through:
 
-## 9. Database
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- Confusion matrix.
+
+## 10. Database Management
 
 **SQLite**
 
-Used for permanent storage of waste classification records.
+SQLite provides persistent storage for classification information.
 
-## 10. Development Environment
+The database stores:
 
-- Visual Studio Code
-- macOS
-- Python virtual environment
-- Terminal
+- Classification ID.
+- Predicted waste category.
+- Confidence score.
+- Timestamp.
 
-## 11. Dataset
+## 11. Development Environment
+
+The project was developed using:
+
+- Visual Studio Code.
+- macOS.
+- Python virtual environment.
+- Terminal.
+- Git and GitHub for version control and source code hosting.
+
+## 12. Dataset
 
 **Garbage Classification Dataset**
 
-Source:
+The project uses a garbage classification image dataset for training and evaluating the AI model.
+
+**Dataset Information:**
+
+| Parameter | Details |
+|---|---|
+| Total Images | 2,527 |
+| Number of Categories | 6 |
+| Categories | Cardboard, Glass, Metal, Paper, Plastic and Trash |
+| Training Images | 2,022 |
+| Validation Images | 505 |
+
+**Dataset Source:**
+
 https://www.kaggle.com/datasets/asdasdasasdas/garbage-classification
 
-Total images: 2,527.
+## 13. Conclusion
 
-Categories: Cardboard, Glass, Metal, Paper, Plastic and Trash.
+The selected technology stack provides the necessary tools to develop an AI-based waste classification system.
+
+The integration of MobileNetV2, TensorFlow, Streamlit and SQLite enables EcoSort AI to perform image-based waste classification, provide recycling recommendations and maintain classification records through an interactive application.
 
 ---
 

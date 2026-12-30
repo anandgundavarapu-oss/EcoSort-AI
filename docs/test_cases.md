@@ -1,18 +1,22 @@
-
 # EcoSort AI — Software Test Cases
 
 ## 1. Introduction
 
-This document describes the functional testing performed on the EcoSort AI application.
+This document describes the functional testing and model evaluation of the EcoSort AI application.
+
+The purpose of testing is to verify that the application performs its core functions correctly, including image uploading, AI-based waste classification, recycling recommendations, database storage and analytics.
 
 ## 2. Test Environment
 
-- Operating System: macOS
-- Programming Language: Python 3.11
-- Application Framework: Streamlit
-- AI Framework: TensorFlow / Keras
-- Database: SQLite
-- AI Model: MobileNetV2
+| Component | Specification |
+|---|---|
+| Operating System | macOS |
+| Programming Language | Python 3.11 |
+| Application Framework | Streamlit |
+| AI Framework | TensorFlow / Keras |
+| Database | SQLite |
+| AI Model | MobileNetV2 |
+| Image Processing | Pillow |
 
 ## 3. Functional Test Cases
 
@@ -21,7 +25,7 @@ This document describes the functional testing performed on the EcoSort AI appli
 | TC01 | Open EcoSort AI | Application loads successfully |
 | TC02 | Upload JPG image | Image is accepted |
 | TC03 | Upload PNG image | Image is accepted |
-| TC04 | Upload unsupported file | File is rejected |
+| TC04 | Upload unsupported file | File is rejected or handled appropriately |
 | TC05 | Classify cardboard image | Cardboard prediction is displayed |
 | TC06 | Classify glass image | Glass prediction is displayed |
 | TC07 | Classify metal image | Metal prediction is displayed |
@@ -29,31 +33,71 @@ This document describes the functional testing performed on the EcoSort AI appli
 | TC09 | Classify plastic image | Plastic prediction is displayed |
 | TC10 | Classify trash image | Trash prediction is displayed |
 | TC11 | Display confidence | Confidence percentage is shown |
-| TC12 | Display recommendation | Disposal guidance is shown |
+| TC12 | Display recommendation | Relevant recycling guidance is shown |
 | TC13 | Save classification | Record is stored in SQLite |
-| TC14 | Restart application | Previously saved records remain |
-| TC15 | Open analytics dashboard | Statistics and chart are displayed |
-| TC16 | Open classification history | Stored records are displayed |
+| TC14 | Restart application | Previously saved records remain available |
+| TC15 | Open analytics dashboard | Statistics and visualizations are displayed |
+| TC16 | Open classification history | Previously stored records are displayed |
 
-## 4. Model Evaluation
+## 4. Functional Testing Results
 
-Validation dataset: 505 images.
+The following functional areas have been tested during MVP verification:
 
-Validation accuracy: 85.54%.
+| Testing Area | Result |
+|---|---|
+| Application startup | Successful |
+| Image upload and classification | Successful |
+| Six-category classification testing | Completed |
+| Confidence score display | Verified |
+| Recycling recommendation | Verified |
+| SQLite record storage | Verified |
+| Classification history | Verified |
+| Database persistence after restart | Verified |
+| Analytics dashboard | Verified |
 
-Macro F1-score: 0.83.
+Note: These results represent the functional checks performed during MVP testing. They do not imply that every possible input or edge case has been tested.
 
-Weighted F1-score: 0.86.
+## 5. AI Model Evaluation
 
-## 5. Testing Summary
+The trained MobileNetV2 model was evaluated using a validation dataset containing 505 images.
 
-The application has been tested for image uploading, waste classification, recommendation generation, database storage, application restart persistence and analytics display.
+| Evaluation Metric | Result |
+|---|---:|
+| Validation Accuracy | 85.54% |
+| Macro F1-Score | 0.83 |
+| Weighted F1-Score | 0.86 |
 
-The model has been evaluated using precision, recall, F1-score and a confusion matrix.
+Additional evaluation measures include:
 
-## 6. Limitations
+- Precision
+- Recall
+- F1-score
+- Confusion matrix
+
+These measures help assess the model's classification performance across different waste categories.
+
+## 6. Testing Summary
+
+The EcoSort AI application has undergone functional testing of its major MVP components.
+
+The testing verified image-based classification, recycling recommendation generation, SQLite database storage, classification history, application restart persistence and analytics display.
+
+The model evaluation results indicate that the trained model provides a foundation for automated waste classification.
+
+## 7. Limitations
 
 - Model performance depends on input image quality.
-- The model currently supports six waste categories.
+- The current model supports six waste categories.
 - Classification confidence is not a guarantee of prediction correctness.
-- Further real-world testing is required.
+- Similar-looking waste materials may be misclassified.
+- Further testing with diverse real-world images is required.
+
+## 8. Conclusion
+
+The functional testing demonstrates that the core EcoSort AI MVP features operate as expected in the tested scenarios.
+
+Further testing and model improvements can enhance reliability and classification performance.
+
+---
+
+**EcoSort AI — Software Test Cases**

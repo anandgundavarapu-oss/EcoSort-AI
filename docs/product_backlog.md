@@ -1,9 +1,10 @@
-
 # EcoSort AI — Product Backlog
 
 ## 1. Introduction
 
-The product backlog contains the features and requirements planned for the EcoSort AI project.
+The product backlog contains the features, requirements and planned enhancements of the EcoSort AI project.
+
+It is maintained to organize development activities and prioritize the features required to deliver a functional AI-based recycling and waste management application.
 
 ## 2. Product Backlog Items
 
@@ -32,19 +33,46 @@ The product backlog contains the features and requirements planned for the EcoSo
 
 ## 3. Priority Definitions
 
-- High: Essential features required for the current MVP.
-- Medium: Planned improvements to the current application.
-- Low: Long-term enhancements.
+- **High:** Essential features required to develop and demonstrate the current MVP.
+- **Medium:** Improvements planned for subsequent development iterations.
+- **Low:** Long-term features that may be explored in future versions.
 
 ## 4. Current Product Status
 
-The current MVP supports six waste categories, image-based classification, recycling recommendations, permanent classification history and an analytics dashboard.
+The current EcoSort AI MVP includes:
 
-The current model achieved 85.54% validation accuracy on 505 validation images.
+- Image-based waste classification.
+- Six supported waste categories: cardboard, glass, metal, paper, plastic and trash.
+- MobileNetV2-based deep learning classification.
+- Confidence score display.
+- Category-specific recycling recommendations.
+- SQLite-based classification history.
+- Analytics dashboard for classification statistics.
+
+### Model Performance
+
+The trained model achieved:
+
+| Evaluation Metric | Result |
+|---|---:|
+| Validation Accuracy | 85.54% |
+| Macro F1-Score | 0.83 |
+| Weighted F1-Score | 0.86 |
+| Validation Images | 505 |
 
 ## 5. Future Development
 
-Future development will focus on improving classification performance, expanding waste categories and exploring real-time waste detection.
+The planned development activities include:
+
+1. Improving classification accuracy and model generalization.
+2. Expanding the number of supported waste categories.
+3. Enhancing the user interface and experience.
+4. Introducing real-time camera-based waste detection.
+5. Exploring IoT-based waste monitoring and smart waste management.
+
+## 6. Conclusion
+
+The current product backlog establishes the development priorities of EcoSort AI. The essential MVP features have been implemented, providing a foundation for future improvements and additional waste management capabilities.
 
 ---
 
